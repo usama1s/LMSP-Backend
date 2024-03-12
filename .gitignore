@@ -20,7 +20,6 @@ uploads/
 Thumbs.db
 
 # Editor-specific files
-.vscode/
 .idea/
 
 # Dependency directories
@@ -37,3 +36,4 @@ yarn-error.log
 yarn-debug.log
 
 # Optionally, you can add your own project-specific ignores here.
+config.bat
